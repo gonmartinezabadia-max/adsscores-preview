@@ -4,19 +4,19 @@
     "reason": "Gateway deploys independently; no backend identity inferred from a frontend build"
   },
   "export": {
-    "file_count": 3990,
+    "file_count": 4054,
     "manifest": "build-files.json",
-    "manifest_sha256": "ca0193c6ccc5947de46b9e6fe309bf823a28a9b0a88305a708e1b90e863d880f",
+    "manifest_sha256": "82ce284724cfe691255a38fa5fd580f9159f63552b266a1fcd6ff4756a5f83ed",
     "scope": "all published files except provenance, .git and .github; includes retained static chunks"
   },
-  "generated_at": "2026-11-29T02:32:13.649498+00:00",
+  "generated_at": "2026-11-29T08:46:26.943126+00:00",
   "provenance_mode": "postbuild_source_and_export_inventory",
-  "release": "ads-scores-ui608-expiry-check",
+  "release": "ads-scores-ui615-totp-flagoff",
   "schema_version": 2,
   "source": {
     "base_commit": null,
     "commit_is_base_only": true,
     "tree_manifest": "build-inputs.json",
-    "tree_sha256": "de62348596ab7a94de8487713841b995acf9c4915c96d4468029a7dfc7656d6c"
+    "tree_sha256": "159c0de057a1a7b3275ca06205e1a7cbd8071a5d68a94c0792bc33dfeb3465a3"
   }
 }
