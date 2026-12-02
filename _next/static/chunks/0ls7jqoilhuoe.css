@@ -9,7 +9,7 @@
 /* Ads Scores layout polish 2026-12-02 */
 main.shell-main>*+*{margin-top:20px!important}
 ._9e_TYW_page{gap:20px!important;padding:22px!important}
-._9e_TYW_cards{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))!important}
+
 ._9e_TYW_metricCard{display:flex!important;flex-direction:column!important}
 ._9e_TYW_cardValue{margin-top:auto!important;padding-top:8px!important}
 ._9e_TYW_platforms{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important}
